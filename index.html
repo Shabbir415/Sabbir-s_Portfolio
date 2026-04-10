@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shabbir's - Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav">
+      <div class="nav-container">
+        <div class="logo">Shabbir</div>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="profile-section hero-reveal">
+          <img src="image/pic.png" alt="Your Photo" class="profile-pic" />
+          <div class="profile-name">Al Arafat Hussain Shabbir</div>
+        </div>
+
+        <div class="text-section hero-reveal">
+          <h1>
+            Hi, I'm <br /><span style="color: #00f5ff; font-weight: 900"
+              >Shabbir</span
+            >
+          </h1>
+          <p class="hero-subtitle">
+            Computer Science student at Metropolitan University, Sylhet.<br />
+            Passionate about building scalable web applications with modern
+            technologies.
+          </p>
+          <div class="cta-buttons">
+            <a href="#projects" class="btn-primary">My Projects</a>
+            <a href="#contact" class="btn-secondary">Contact Me</a>
+          </div>
+          <div class="hero-social-links">
+            <a
+              href="https://github.com/your-username"
+              target="_blank"
+              class="hero-social-link"
+              title="GitHub"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://linkedin.com/in/your-username"
+              target="_blank"
+              class="hero-social-link"
+              title="LinkedIn"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>CSE Undergraduate Student</h3>
+          <p>
+            I'm a Computer Science & Engineering student at Metropolitan
+            University, Sylhet, passionate about building modern, impactful web
+            applications. I thrive at the intersection of clean code and
+            beautiful design. My journey spans Java development, frontend
+            engineering with React, UI/UX design in Figma, backend scripting
+            with PHP & MySQL, and exploring machine learning with Python. When
+            I'm not coding, I'm constantly learning — staying up-to-date with
+            the latest in web technologies and AI to bring fresh ideas to every
+            project.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <div>React</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <div>Node.js</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <div>Python</div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div>MongoDB</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="image/flower.png" alt="E-Commerce Platform" />
+          </div>
+          <div class="project-content">
+            <h3>Responsive Flowers</h3>
+            <div class="project-tech">
+              <span class="tech-tag">Html</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <p>
+              This project is a sleek, fully responsive web application that
+              utilizes modern CSS to ensure a seamless viewing experience across
+              all devices. It features an aesthetically pleasing UI with elegant
+              flower-themed cards and smooth interactive hover effects. Overall,
+              it serves as an excellent demonstration of clean front-end
+              development and adaptive layout design.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://shabbir415.github.io/Responsive-Flowers/"
+                target="_blank"
+                class="project-btn live-btn"
+              >
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Shabbir415/Responsive-Flowers"
+                target="_blank"
+                class="project-btn github-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="image/em.png" alt="Task Manager" />
+          </div>
+          <div class="project-content">
+            <h3>Emergency Hotline</h3>
+            <div class="project-tech">
+              <span class="tech-tag">Html</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <p>
+              This project is a dedicated web platform designed to provide quick
+              access to essential emergency services and hotline numbers. It
+              features a clean, user-friendly interface that organizes critical
+              contact information—such as medical, fire, and police
+              services—into an accessible layout for urgent situations. By
+              utilizing responsive web design, the site ensures that anyone in
+              need can reliably retrieve life-saving information from any
+              device.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://shabbir415.github.io/-B12-A5-Emergency-Hotline/"
+                target="_blank"
+                class="project-btn live-btn"
+              >
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Shabbir415/-B12-A5-Emergency-Hotline"
+                target="_blank"
+                class="project-btn github-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="image/as.png" alt="Webflow Agencies" />
+          </div>
+          <div class="project-content">
+            <h3>Webflow Agencies</h3>
+            <div class="project-tech">
+              <span class="tech-tag">Html</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <p>
+              Webflow Agencies specialize in building high-end, custom websites
+              using a visual-first development platform that bridges the gap
+              between design and clean code. They provide clients with rapid
+              deployment cycles and an intuitive Content Management System
+              (CMS), making it easy for businesses to manage their own site
+              updates without technical help. These agencies are highly valued
+              for their ability to deliver bespoke, responsive, and SEO-friendly
+              digital experiences that often outperform traditional templates.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://shabbir415.github.io/My-first-assignment/"
+                target="_blank"
+                class="project-btn live-btn"
+              >
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Shabbir415/My-first-assignment"
+                target="_blank"
+                class="project-btn github-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-image">
+            <img src="image/sc.jpg" alt="Webflow Agencies" />
+          </div>
+          <div class="project-content">
+            <h3>Hack The World</h3>
+            <div class="project-tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDb</span>
+              <span class="tech-tag">Express.js</span>
+            </div>
+            <p>
+              Hack the World is a cybersecurity-focused repository that serves
+              as a collaborative hub for exploring ethical hacking techniques
+              and security tools. It provides a structured collection of
+              resources designed to help developers and security enthusiasts
+              understand vulnerabilities and defensive strategies. The project
+              highlights a commitment to learning through hands-on
+              experimentation with network security and penetration testing
+              concepts.
+            </p>
+            <div class="project-links">
+              <!-- <a
+                href="https://your-live-link.com"
+                target="_blank"
+                class="project-btn live-btn"
+              >
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a> -->
+              <a
+                href="https://github.com/mahmudulhaquequdrati/hack-the-world"
+                target="_blank"
+                class="project-btn github-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-desc">
+        Feel free to reach out for new projects, internships, or collaborations.
+        I'm always open and ready to connect!
+      </p>
+      <div style="max-width: 600px; margin: 0 auto 60px">
+        <p class="contact-email">shabbirrahman75919@gmail.com</p>
+        <p class="contact-info">+880 1782-469481 | Sylhet, Bangladesh</p>
+      </div>
+      <div class="social-links">
+        <a
+          href="https://github.com/Shabbir415"
+          target="_blank"
+          class="social-link"
+          title="GitHub"
+        >
+          <i class="fab fa-github"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/al-arafat-hussain-sabbir-094640338/"
+          target="_blank"
+          class="social-link"
+          title="LinkedIn"
+        >
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a
+          href="mailto:shabbirrahman75919@gmail.com"
+          class="social-link"
+          title="Email"
+        >
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a
+          href="https://wa.me/+8801782469481"
+          target="_blank"
+          class="social-link"
+          title="WhatsApp"
+        >
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+      <p class="footer-text">
+        © 2026 Al Arafat Hussain Shabbir. Made with using modern web tech.
+      </p>
+    </section>
+
+    <script>
+      // Smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      // Navbar scroll effect
+      window.addEventListener("scroll", () => {
+        const nav = document.querySelector(".nav");
+        if (window.scrollY > 100) {
+          nav.style.background = "rgba(10,10,10,0.98)";
+          nav.style.backdropFilter = "blur(30px)";
+          nav.style.boxShadow = "0 10px 40px rgba(0,0,0,0.5)";
+        } else {
+          nav.style.background = "rgba(10,10,10,0.9)";
+          nav.style.backdropFilter = "blur(20px)";
+          nav.style.boxShadow = "none";
+        }
+      });
+
+      // Scroll reveal for non-hero sections
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add("active");
+            }, index * 150);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".reveal").forEach((el) => {
+        observer.observe(el);
+      });
+
+      // Hero section subtle parallax
+      window.addEventListener("mousemove", (e) => {
+        const mouseX = (e.clientX / window.innerWidth - 0.5) * 20;
+        const mouseY = (e.clientY / window.innerHeight - 0.5) * 20;
+        const heroBg = document.querySelector(".hero-bg");
+        heroBg.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
+      });
+
+      // Page load animation
+      window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+      });
+    </script>
+  </body>
+</html>
